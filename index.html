@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Неон-Арена</title>
+    <meta name="description" content="Аркадная неоновая игра в браузере: выживайте и набирайте очки." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-wrap" role="application" aria-label="Игра «Неон-Арена»">
+        <canvas id="game" aria-label="Игровое поле" tabindex="0"></canvas>
+
+        <div id="hud" class="hud" aria-live="polite">
+          <div class="hud__left">
+            <div class="pill" id="hud-hp">Здоровье: 100</div>
+            <div class="pill ghost" id="hud-wave">Волна: 1</div>
+          </div>
+          <div class="hud__right">
+            <div class="pill" id="hud-score">Очки: 0</div>
+            <div class="pill ghost" id="hud-best">Рекорд: 0</div>
+          </div>
+        </div>
+
+        <div id="overlay" class="overlay active">
+          <div class="panel" id="panel">
+            <div class="brand">
+              <div class="logo">НЕОН-АРЕНА</div>
+              <div class="tag">Выживание против дронов. Быстро. Чисто. По-русски.</div>
+            </div>
+
+            <section class="screen" id="screen-menu" aria-label="Главное меню">
+              <div class="stats">
+                <div class="stat">
+                  <div class="stat__label">Лучший результат</div>
+                  <div class="stat__value" id="menu-best">0</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__label">Подсказка</div>
+                  <div class="stat__value">Нажмите F для полного экрана</div>
+                </div>
+              </div>
+
+              <div class="buttons">
+                <button class="btn primary" id="start-btn">Играть</button>
+                <button class="btn" id="settings-btn">Настройки</button>
+                <a class="btn linklike" href="assets.html" target="_blank" rel="noreferrer">Библиотеки ассетов</a>
+              </div>
+
+              <div class="controls">
+                <div class="controls__title">Управление</div>
+                <div class="controls__grid">
+                  <div><span class="kbd">Стрелки</span> или <span class="kbd">WASD</span></div>
+                  <div>движение</div>
+                  <div><span class="kbd">Мышь</span></div>
+                  <div>прицел</div>
+                  <div><span class="kbd">Пробел</span> / <span class="kbd">ЛКМ</span></div>
+                  <div>выстрел</div>
+                  <div><span class="kbd">Esc</span></div>
+                  <div>пауза</div>
+                  <div><span class="kbd">R</span></div>
+                  <div>перезапуск</div>
+                  <div><span class="kbd">F</span></div>
+                  <div>полный экран</div>
+                </div>
+              </div>
+
+              <div class="footer">
+                <span class="muted">Нажмите Enter, чтобы начать без мыши.</span>
+                <span class="muted">версия 0.1</span>
+              </div>
+            </section>
+
+            <section class="screen hidden" id="screen-settings" aria-label="Настройки">
+              <div class="screen__title">Настройки</div>
+
+              <div class="form">
+                <label class="field">
+                  <span class="field__label">Сложность</span>
+                  <select id="difficulty" aria-label="Выбор сложности">
+                    <option value="easy">Легко</option>
+                    <option value="normal" selected>Нормально</option>
+                    <option value="hard">Сложно</option>
+                  </select>
+                </label>
+
+                <label class="field checkbox">
+                  <input type="checkbox" id="opt-effects" checked />
+                  <span>Эффекты (частицы и свечение)</span>
+                </label>
+
+                <label class="field checkbox">
+                  <input type="checkbox" id="opt-shake" checked />
+                  <span>Тряска экрана при попадании</span>
+                </label>
+              </div>
+
+              <div class="buttons">
+                <button class="btn primary" id="settings-back">Назад</button>
+              </div>
+            </section>
+
+            <section class="screen hidden" id="screen-pause" aria-label="Пауза">
+              <div class="screen__title">Пауза</div>
+              <div class="muted">Нажмите <span class="kbd">Esc</span>, чтобы продолжить.</div>
+              <div class="buttons">
+                <button class="btn primary" id="resume-btn">Продолжить</button>
+                <button class="btn" id="to-menu-btn">В меню</button>
+              </div>
+            </section>
+
+            <section class="screen hidden" id="screen-gameover" aria-label="Игра окончена">
+              <div class="screen__title">Игра окончена</div>
+              <div class="result">
+                <div class="result__row"><span>Очки</span><strong id="over-score">0</strong></div>
+                <div class="result__row"><span>Рекорд</span><strong id="over-best">0</strong></div>
+              </div>
+              <div class="buttons">
+                <button class="btn primary" id="restart-btn">Сыграть ещё раз</button>
+                <button class="btn" id="over-menu-btn">В меню</button>
+              </div>
+              <div class="muted">Enter — ещё раз. Esc — меню.</div>
+            </section>
+          </div>
+        </div>
+
+        <noscript>
+          <div class="noscript">Для игры нужен JavaScript.</div>
+        </noscript>
+      </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

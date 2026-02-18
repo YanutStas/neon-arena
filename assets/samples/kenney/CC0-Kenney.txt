@@ -1,0 +1,5 @@
+Kenney assets are provided under CC0 1.0 Universal (Public Domain Dedication).
+Source (asset page): https://kenney.nl/assets/space-shooter-redux
+Download used: https://kenney.nl/media/pages/assets/space-shooter-redux/b31285e83d-1677669442/kenney_space-shooter-redux.zip
+
+Note: Always confirm license terms on the source page before shipping.

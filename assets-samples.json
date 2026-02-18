@@ -1,0 +1,67 @@
+[
+  {
+    "source": "Kenney — Space Shooter Redux (CC0)",
+    "sourceUrl": "https://kenney.nl/assets/space-shooter-redux",
+    "license": "CC0",
+    "cols": [
+      {
+        "title": "Игрок / противники",
+        "thumbs": [
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/playerShip1_green.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/playerShip1_green.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/playerShip2_orange.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/playerShip2_orange.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/ufoGreen.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/ufoGreen.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/ufoBlue.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/ufoBlue.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/Enemies/enemyBlack1.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/Enemies/enemyBlack1.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/Enemies/enemyRed2.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/Enemies/enemyRed2.png"
+          }
+        ]
+      },
+      {
+        "title": "UI / выстрелы",
+        "thumbs": [
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/UI/buttonBlue.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/UI/buttonBlue.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/UI/buttonGreen.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/UI/buttonGreen.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/UI/playerLife3_green.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/UI/playerLife3_green.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/UI/cursor.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/UI/cursor.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/Lasers/laserBlue07.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/Lasers/laserBlue07.png"
+          },
+          {
+            "src": "assets/samples/kenney/space-shooter-redux/PNG/Lasers/laserRed07.png",
+            "path": "assets/samples/kenney/space-shooter-redux/PNG/Lasers/laserRed07.png"
+          }
+        ]
+      }
+    ]
+  }
+]

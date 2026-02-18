@@ -1,0 +1,3 @@
+This folder contains third-party sample assets downloaded for comparison.
+Only assets that are free to use without registration/payment are included.
+See per-source license notes next to each sample set.

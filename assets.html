@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Неон-Арена — библиотеки ассетов</title>
+    <meta name="description" content="Сравнение бесплатных библиотек ассетов с примерами: персонажи, противники, окружение, UI, звук." />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets-page.css" />
+  </head>
+  <body>
+    <main class="ap">
+      <header class="ap__header">
+        <div class="ap__brand">
+          <div class="ap__title">Библиотеки бесплатных игровых ассетов</div>
+          <div class="ap__subtitle">
+            Только бесплатные источники без регистрации и оплаты. На странице есть локальные примеры (скачаны в репозиторий).
+          </div>
+        </div>
+
+        <div class="ap__actions">
+          <a class="btn linklike" href="index.html">Назад к игре</a>
+          <a class="btn primary linklike" href="#samples">Смотреть примеры</a>
+          <a class="btn linklike" href="#table">Сравнение</a>
+        </div>
+      </header>
+
+      <section class="ap__filters" aria-label="Фильтры">
+        <div class="chiprow" id="chiprow-types" aria-label="Тип ассетов"></div>
+        <div class="chiprow" id="chiprow-license" aria-label="Лицензия"></div>
+        <div class="ap__search">
+          <label class="ap__searchLabel" for="q">Поиск по названию / заметке</label>
+          <input id="q" class="ap__searchInput" type="search" placeholder="например: персонажи, пиксель, CC0, звук" autocomplete="off" />
+        </div>
+      </section>
+
+      <section class="ap__grid" aria-label="Ключевые аспекты">
+        <div class="card"><div class="card__k">Игрок</div><div class="card__v">Спрайты/модели персонажей и анимации.</div></div>
+        <div class="card"><div class="card__k">Противники</div><div class="card__v">Монстры/роботы/юниты, чаще наборами.</div></div>
+        <div class="card"><div class="card__k">Окружение</div><div class="card__v">Тайлы, пропсы, текстуры, фон.</div></div>
+        <div class="card"><div class="card__k">UI</div><div class="card__v">Кнопки, панели, иконки, HUD.</div></div>
+        <div class="card"><div class="card__k">Звук</div><div class="card__v">SFX/музыка: почти всегда по-файловая лицензия.</div></div>
+      </section>
+
+      <section class="ap__samples" id="samples" aria-label="Примеры ассетов">
+        <div class="ap__tableHead">
+          <div class="ap__tableTitle">Примеры (локально)</div>
+          <div class="ap__tableHint">Это реальные файлы в `assets/samples/`.</div>
+        </div>
+
+        <div class="sampleGrid" id="sampleGrid"></div>
+      </section>
+
+      <section class="ap__table" id="table" aria-label="Таблица сравнения">
+        <div class="ap__tableHead">
+          <div class="ap__tableTitle">Сравнение источников</div>
+          <div class="ap__tableHint">Клик по строке открывает сайт в новой вкладке.</div>
+        </div>
+
+        <div class="tableWrap" role="region" aria-label="Таблица" tabindex="0">
+          <table class="tbl">
+            <thead>
+              <tr>
+                <th>Источник</th>
+                <th>Игрок</th>
+                <th>Противники</th>
+                <th>Окружение</th>
+                <th>UI</th>
+                <th>Звук</th>
+                <th>Лицензия</th>
+                <th>Форматы</th>
+                <th>Заметка</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="ap__footer">
+        <div class="muted">
+          Если выберешь конкретный стиль: скажи какой (пиксель/lowpoly/неон/реализм) и 2D или 3D.
+          Я заменю примитивы в игре на выбранные ассеты и добавлю credits.
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="assets-page.js"></script>
+  </body>
+</html>
