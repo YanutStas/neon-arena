@@ -1,0 +1,50 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare site (no build)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          # Copy only what is needed for a static site. This also avoids deploying editor temp files.
+          cp -R index.html assets.html styles.css main.js assets_kenney.js assets-page.css assets-page.js assets-samples.json replay-actions.json replay-assets-actions.json _site/ || true
+          cp -R assets _site/
+          # GitHub Pages + Jekyll sometimes ignores files/folders starting with underscore.
+          # Also ensure no Jekyll processing.
+          touch _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
