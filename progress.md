@@ -21,3 +21,4 @@ Original prompt: Create and repeat a playable web game in this workspace, checki
 - Воспроизводимый прогон `./replay.sh` успешно отрисовывает корабль/врагов/лазеры (см. `output/web-game/shot-*.png`).
 - Фон теперь из Kenney (`Backgrounds/darkPurple.png`) + взрывы на кадрах `PNG/Effects/fire00..07.png`.
 - Прицел улучшен: анимированные кольца + Kenney cursor поверх.
+- Подготовлен деплой на GitHub Pages через Actions: `.github/workflows/pages.yml` (деплоит только нужные файлы в `_site`, чтобы не тащить временные/редакторные файлы).
